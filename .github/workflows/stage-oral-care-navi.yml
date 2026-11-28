@@ -1,0 +1,27 @@
+name: Stage Oral Care Navi (no deploy)
+on:
+  push:
+    branches:
+      - staging/oral-care-navi-20261129
+permissions:
+  contents: read
+jobs:
+  stage:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Prepare pinned source and validate staged build
+        run: python3 migration/oral-care/prepare.py --out oral-care-stage
+      - name: Upload staging archive (not deployed)
+        uses: actions/upload-artifact@v4
+        with:
+          name: oral-care-navi-staging
+          path: oral-care-stage/
+          if-no-files-found: error
+          retention-days: 30
