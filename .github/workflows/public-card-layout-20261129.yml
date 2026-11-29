@@ -1,0 +1,73 @@
+name: Public article cards at six widths
+on:
+  push:
+    branches: [qa/phone-layout-20261129]
+    paths: ['.github/workflows/public-card-layout-20261129.yml']
+permissions: {}
+jobs:
+  catalog:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - name: Measure the published public catalog
+        shell: bash
+        run: |
+          set -euo pipefail
+          export CHROME="$(command -v google-chrome || command -v chromium)"
+          "$CHROME" --version
+          cd "$RUNNER_TEMP"
+          npm install --no-save --ignore-scripts --no-audit --no-fund playwright-core@1.55.0
+          echo '|Viewport|Columns|Row items|Card widths|Card heights|Special button heights|Dates / summaries|' >> "$GITHUB_STEP_SUMMARY"
+          echo '|---:|---:|---|---|---|---|---|' >> "$GITHUB_STEP_SUMMARY"
+          node <<'CATALOG_TEST'
+          const {chromium}=require('playwright-core');
+          const assert=require('node:assert/strict'),fs=require('node:fs');
+          const origin='https://y-sensei-study-library.mxe05064.chatgpt.site';
+          (async()=>{
+           const browser=await chromium.launch({executablePath:process.env.CHROME,headless:true});
+           try{
+             const widthList=[360,390,768,1024,1440,1920];
+             let oldColumns=0;
+             for(const width of widthList){
+               const ctx=await browser.newContext({viewport:{width,height:900},isMobile:width<600,hasTouch:width<900,locale:'ja-JP'});
+               const p=await ctx.newPage();
+               const catalogPromise=p.waitForResponse(r=>r.url()===origin+'/api/catalog'&&r.request().method()==='GET');
+               await p.goto(origin+'/',{waitUntil:'domcontentloaded'});
+               const data=await (await catalogPromise).json();assert.equal(data.articles.length,8);
+               await p.locator('#articles .article-summary').nth(7).waitFor();await p.evaluate(()=>document.fonts.ready);
+               const m=await p.evaluate(()=>{
+                 const box=e=>{let r=e.getBoundingClientRect();return {x:Math.round(r.left),y:Math.round(r.top),w:Math.round(r.width),h:Math.round(r.height)}};
+                 const cards=Array.from(document.querySelectorAll('#articles > li')).map(el=>{
+                   const date=el.querySelector('time'),summary=el.querySelector('.article-summary'),title=el.querySelector('h3'),link=el.querySelector('a.article-link');
+                   return {box:box(el),date:date?.dateTime,dateLabel:date?.textContent.trim(),dateHeight:date?box(date).h:0,
+                     summary:summary?.textContent.trim(),summaryHeight:summary?box(summary).h:0,title:title?.textContent.trim(),href:link?.pathname,};
+                 });
+                 const buttons=Array.from(document.querySelector('.special-buttons').children).map(e=>({box:box(e),tag:e.tagName}));
+                 return {width:document.documentElement.clientWidth,docWidth:document.documentElement.scrollWidth,cards,buttons};
+               });
+               assert.equal(m.width,width);assert.equal(m.docWidth,width);assert.equal(m.cards.length,8);
+               const rows=new Map;
+               for(const c of m.cards){
+                 const a=data.articles.find(x=>c.href==='/read/'+x.id);assert.ok(a);assert.equal(c.title,a.title);assert.equal(c.date,a.updatedAt);
+                 assert.match(c.dateLabel,/\d+年\d+月\d+日\s*更新/);assert.ok(c.dateHeight>0&&c.summaryHeight>0&&c.summary.length>0);
+                 if(a.summary)assert.equal(c.summary,a.summary);
+                 const b=c.box;assert.ok(b.w>0&&b.h>0&&b.x>=-1&&b.x+b.w<=width+1);rows.set(b.y,1+(rows.get(b.y)||0));
+               }
+               const cols=Math.max(...rows.values());assert.ok(cols>=oldColumns);oldColumns=cols;
+               if(width<600)assert.equal(cols,1);else assert.ok(cols>=2);
+               if(width>=1440)assert.ok(cols>=4);
+               assert.equal(m.buttons.length,5);assert.equal(m.buttons.filter(b=>b.tag==='A').length,2);assert.ok(m.buttons.every(b=>b.box.h>0&&b.box.x>=0&&b.box.x+b.box.w<=width+1));
+               const compact=Math.max(...m.buttons.map(b=>b.box.h));const heights=m.cards.map(c=>c.box.h);assert.ok(compact<Math.min(...heights));
+               const out={width,docWidth:m.docWidth,columns:cols,rows:[...rows.values()],cardW:m.cards.map(c=>c.box.w),cardH:heights,visibleDates:8,visibleSummaries:8,specialButtonH:m.buttons.map(b=>b.box.h)};console.log(JSON.stringify(out));
+               fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY,'|'+[width,cols,[...rows.values()].join('/'),out.cardW.join('/'),heights.join('/'),out.specialButtonH.join('/'),'8 / 8'].join('|')+'|\n');
+               const openTargets=width===1440?m.cards:m.cards.slice(0,1);
+               for(const c of openTargets){
+                 await p.locator('a.article-link').filter({hasText:c.title}).click();await p.waitForURL(origin+c.href);await p.locator('iframe#article').waitFor();
+                 assert.equal(await p.locator('iframe#article').getAttribute('title'),c.title);
+                 await p.getByRole('link',{name:'書斎の一覧',exact:true}).click();await p.locator('#articles .article-link').nth(7).waitFor();
+               }
+               await ctx.close();
+             }
+           }finally{await browser.close()}
+          })().catch(e=>{console.error(String(e));process.exitCode=1});
+          CATALOG_TEST
