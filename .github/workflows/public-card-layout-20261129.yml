@@ -60,6 +60,23 @@ jobs:
                const compact=Math.max(...m.buttons.map(b=>b.box.h));const heights=m.cards.map(c=>c.box.h);assert.ok(compact<Math.min(...heights));
                const out={width,docWidth:m.docWidth,columns:cols,rows:[...rows.values()],cardW:m.cards.map(c=>c.box.w),cardH:heights,visibleDates:8,visibleSummaries:8,specialButtonH:m.buttons.map(b=>b.box.h)};console.log(JSON.stringify(out));
                fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY,'|'+[width,cols,[...rows.values()].join('/'),out.cardW.join('/'),heights.join('/'),out.specialButtonH.join('/'),'8 / 8'].join('|')+'|\n');
+               if(width===1440){
+                 const disclosure=p.locator('details.article-tag-disclosure').first();
+                 const trigger=disclosure.locator('summary'),filter=disclosure.getByRole('button').first();
+                 assert.equal(await disclosure.evaluate(e=>e.open),false);
+                 const count=await disclosure.locator('.tag-button').count();assert.ok(count>0);
+                 assert.match(await trigger.innerText(),new RegExp('タグ\\s*'+count));
+                 const closedHeight=await disclosure.locator('xpath=ancestor::li').first().evaluate(e=>Math.round(e.getBoundingClientRect().height));
+                 await trigger.click();assert.equal(await disclosure.evaluate(e=>e.open),true);assert.ok(await filter.isVisible());
+                 const openedHeight=await disclosure.locator('xpath=ancestor::li').first().evaluate(e=>Math.round(e.getBoundingClientRect().height));
+                 await trigger.click();assert.equal(await disclosure.evaluate(e=>e.open),false);
+                 await trigger.click();const tag=await filter.innerText();await filter.click();
+                 const expected=data.articles.filter(a=>a.tags.includes(tag));assert.ok(expected.length>0&&expected.length<8);assert.equal(await p.locator('#articles .article-link').count(),expected.length);
+                 assert.deepEqual((await p.locator('#articles .article-link').evaluateAll(es=>es.map(e=>e.pathname))).sort(),expected.map(a=>'/read/'+a.id).sort());
+                 assert.equal(await p.locator('#tag').inputValue(),tag);assert.equal(new URL(p.url()).searchParams.get('tag'),tag);
+                 await p.locator('#reset').click();await p.locator('#articles .article-link').nth(7).waitFor();assert.equal(await p.locator('#tag').inputValue(),'');
+                 console.log(JSON.stringify({tagTest:true,count,closedHeight,openedHeight,displayedAfterFilter:expected.length,clearedCount:8}));
+               }
                const openTargets=width===1440?m.cards:m.cards.slice(0,1);
                for(const c of openTargets){
                  await p.locator('a.article-link').filter({hasText:c.title}).click();await p.waitForURL(origin+c.href);await p.locator('iframe#article').waitFor();
