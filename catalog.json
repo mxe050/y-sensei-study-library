@@ -1,0 +1,277 @@
+{
+  "format": "y-study-public-backup-v1",
+  "site": {
+    "title": "Y先生文献の書斎",
+    "intro": "Y先生、最近はAIに頼っていますので、絶対に原文を確認してください。Y先生を批判的吟味してね。\n\nY先生が批判的吟味をした論文集です。個人的に行っている非公開版より吟味が甘くなっているかもしれません。クローズドの論文は内容が極めて限定的にしか紹介できないし、オープンの論文でも図などの引用は2－3点以内にしています。",
+    "revision": 1,
+    "updatedAt": "2026-11-26T21:40:35.685Z"
+  },
+  "articles": [
+    {
+      "id": "article-257f2b9bc5f50fda52011c76",
+      "filename": "_!DOCTYPE html__20261123_162745.html",
+      "title": "歯周炎と血糖コントロール｜観察研究レビュー・交絡調整・メタ分析の解説書：一般編",
+      "category": "未分類",
+      "tags": [],
+      "summary": "",
+      "revision": 1,
+      "sizeBytes": 48226,
+      "sha256": "d155c1eb796f95a0426aca6243f197e14b6616ba64a31f48cd9ede42f374017d",
+      "createdAt": "2026-11-23",
+      "updatedAt": "2026-11-23",
+      "url": "/read/article-257f2b9bc5f50fda52011c76"
+    },
+    {
+      "id": "article-307b3acd6b46d422921fc32d",
+      "filename": "cryotherapy_24h_meta_lab.html",
+      "title": "根管内冷却療法｜24時間メタ分析ラボ（スマホでは動きません）",
+      "category": "未分類",
+      "tags": [],
+      "summary": "Mohamed 2026・Huang 2026の24時間疼痛メタ分析を再現し、原著照合値で再解析する研究用アプリ。",
+      "revision": 6,
+      "sizeBytes": 946315,
+      "sha256": "bcac6c01810bf8439037fdd101eddd62c7b661098eefaa5b8db914e18e145230",
+      "createdAt": "2026-11-26",
+      "updatedAt": "2026-11-27T06:08:17.687Z",
+      "url": "/read/article-307b3acd6b46d422921fc32d"
+    },
+    {
+      "id": "article-a085da7d-6c83-424b-9643-f7e3cbae2d34",
+      "filename": "Blue_Radical_Evidence_Guide (2).html",
+      "title": "ブルーラジカルと歯周炎｜エビデンス地図とKanno試験の読み方",
+      "category": "未分類",
+      "tags": [],
+      "summary": "",
+      "revision": 1,
+      "sizeBytes": 229443,
+      "sha256": "7571c9a407a410ae9befb9dd6ad1a37582ea9477c630ff78c265367fe57a6301",
+      "createdAt": "2026-11-28T06:39:12.433Z",
+      "updatedAt": "2026-11-28T06:39:12.433Z",
+      "url": "/read/article-a085da7d-6c83-424b-9643-f7e3cbae2d34"
+    },
+    {
+      "id": "article-bc079882-3d6b-40b0-99df-af79bece1f49",
+      "filename": "歯の着色_統合エビデンス学習アプリ_最終版.html",
+      "title": "歯の着色を科学的に理解する｜ 2026.11.28",
+      "category": "未分類",
+      "tags": [],
+      "summary": "",
+      "revision": 1,
+      "sizeBytes": 1818550,
+      "sha256": "81177211d65adb2fd253c0ec9b5da46201269f5d1708e844e40ac98702d9caa1",
+      "createdAt": "2026-11-28T04:51:23.946Z",
+      "updatedAt": "2026-11-28T04:51:23.946Z",
+      "url": "/read/article-bc079882-3d6b-40b0-99df-af79bece1f49"
+    },
+    {
+      "id": "article-d2d13a4a09c8bd04e3a73f2a",
+      "filename": "Periodontitis_T2DM_Observational_Review_Handbook_2026-11-23.html",
+      "title": "歯周炎と血糖コントロール｜観察研究レビュー・交絡調整・メタ分析の解説書：専門家編",
+      "category": "未分類",
+      "tags": [],
+      "summary": "既存2型糖尿病の歯周状態と血糖コントロールを、PECO・診断・原著・交絡調整・メタ分析・批判的吟味から学ぶ独立解説書。",
+      "revision": 1,
+      "sizeBytes": 6168301,
+      "sha256": "aa6736f82f8755f878d4acd2d1fcdc8f60df112fcb5a38e714310b3201988ca9",
+      "createdAt": "2026-11-23",
+      "updatedAt": "2026-11-23",
+      "url": "/read/article-d2d13a4a09c8bd04e3a73f2a"
+    },
+    {
+      "id": "article-db90e1c7-4300-4aa8-9876-9743bc53f3c3",
+      "filename": "Shao_2026_Figure2_CoreGRADE_ClinicalTopics.html",
+      "title": "歯内療法の最新の潮流　拡大するのか　Shao 2026のSRの解説とCore GRADEによる再評価",
+      "category": "未分類",
+      "tags": [],
+      "summary": "",
+      "revision": 1,
+      "sizeBytes": 525768,
+      "sha256": "1d6f8a5c8181ee66ab56450d5350d008cb0a85e23b7af486252ea671f44d64ea",
+      "createdAt": "2026-11-28T16:52:10.781Z",
+      "updatedAt": "2026-11-28T16:52:10.781Z",
+      "url": "/read/article-db90e1c7-4300-4aa8-9876-9743bc53f3c3"
+    },
+    {
+      "id": "article-e1b3acaeb0fe1393d546d2c2",
+      "filename": "Gormley2026_象牙質知覚過敏_統合解説.html",
+      "title": "歯がしみるとき、歯磨剤を替えるとどれくらい楽になるか｜象牙質知覚過敏・Gormley 2026",
+      "category": "歯科保存学",
+      "tags": [
+        "象牙質知覚過敏",
+        "歯磨剤",
+        "ネットワークメタ分析"
+      ],
+      "summary": "象牙質知覚過敏の歯磨剤を比較したGormleyらのレビューを、2週の群間差、確実性、研究選択、利益相反から読む。5つの解説の比較と図解。",
+      "revision": 1,
+      "sizeBytes": 218416,
+      "sha256": "032eb006b6b5d9585c1abe56a3c9b19c31d6f67c03f0438c47fee306a3f278a5",
+      "createdAt": "2026-11-22",
+      "updatedAt": "2026-11-22",
+      "url": "/read/article-e1b3acaeb0fe1393d546d2c2"
+    },
+    {
+      "id": "article-e9a322a9-9846-4f71-8197-0749d57d9b34",
+      "filename": "Calabro2026_OFP_主要結果の読解・再解析案内版.html",
+      "title": "Calabrò 2026｜2026年出版の口腔顔面痛・TMDのScRとSR・メタ分析の論文（Core GRADEは趣味で）",
+      "category": "未分類",
+      "tags": [],
+      "summary": "",
+      "revision": 4,
+      "sizeBytes": 689827,
+      "sha256": "8c60d6eb7cbab658893e6e83c168a588f88899f413ab2f9f8d37fd91e7f398a4",
+      "createdAt": "2026-11-28T00:01:38.704Z",
+      "updatedAt": "2026-11-28T00:29:21.560Z",
+      "url": "/read/article-e9a322a9-9846-4f71-8197-0749d57d9b34"
+    }
+  ],
+  "specials": [
+    {
+      "slot": 1,
+      "slug": "orofacial-pain",
+      "title": "口腔顔面痛（含む：バーニングマウス症候群 （舌痛症）・顎関節症）あれこれ",
+      "revision": 0,
+      "versionId": "baseline-1",
+      "files": [
+        {
+          "path": "assets/index-BEinvO--.css",
+          "sha256": "15fff5910e8ff93f3020f36f15b474913db6599927abe08eec48614333970913",
+          "size": 50240
+        },
+        {
+          "path": "assets/index-Bb4PBvg6.js",
+          "sha256": "807c9c437d0a1f2438166e1c94a28187bccb52e4f12dbf0c5229959246683c9b",
+          "size": 864118
+        },
+        {
+          "path": "bmj1-1.jpg",
+          "sha256": "77b99905f2f3084b3403b02cc549fec73d9820cf7cd0070cb67c97a8b4ffdd1b",
+          "size": 82889
+        },
+        {
+          "path": "bmj2-1.jpg",
+          "sha256": "1aba79e5e99dea78733cb2ae552d4bdab3e2a62f13c681a326986ac0b98962b6",
+          "size": 221248
+        },
+        {
+          "path": "bms-pamphlet.png",
+          "sha256": "faddeae3dc31cb46e9f5bf06caac26198436edf99d708afa04c4de7acceea3aa",
+          "size": 7782136
+        },
+        {
+          "path": "bms2-2.jpg",
+          "sha256": "74f01f16cf3a906f9fb1c0f8cf7f6853dc18990c72abc1e82f60414bea69ef84",
+          "size": 88937
+        },
+        {
+          "path": "index.html",
+          "sha256": "a99295eee49ab2ee50ed901ec5220454f330168aff29defae3655cc8275f4603",
+          "size": 538
+        }
+      ]
+    },
+    {
+      "slot": 2,
+      "slug": "oral-care",
+      "title": "Oral Care Navi: ケア・ミール・嚥下",
+      "revision": 0,
+      "versionId": "baseline-2",
+      "files": [
+        {
+          "path": "assets/index-8e1396f969e0.js",
+          "sha256": "8e1396f969e0df5801bcc5e5b3332f4807cd7a4725371d1f130921eef691f5a0",
+          "size": 1350120
+        },
+        {
+          "path": "assets/index-c16cb9d2045f.css",
+          "sha256": "c16cb9d2045f4b2f38c00216c7d7325b2796f371c772a005e73d006a38597db6",
+          "size": 142969
+        },
+        {
+          "path": "favicon.svg",
+          "sha256": "61bc9a161de58248288e6905425d7180f0624c2865007b97d763fdac12043a66",
+          "size": 9522
+        },
+        {
+          "path": "icons.svg",
+          "sha256": "b45fa506195cfcdef406ba9f0c77b36ddc1a7c224040926ec70abc2fdea7b93a",
+          "size": 5031
+        },
+        {
+          "path": "images/tongue/溝圧痕があるが湿潤正常.jpg",
+          "sha256": "9dcfeff773e49ddaa4d4990f3d7a7a8041f3bcfab0a970ce080f83dd877876e5",
+          "size": 162152
+        },
+        {
+          "path": "images/tongue/舌扁桃正常.jpg",
+          "sha256": "146097e08d9a9a6b023f3666599b39b72d8230cfd9baa9f3b116e09b07b9055f",
+          "size": 145148
+        },
+        {
+          "path": "images/tongue/舌潰瘍病的.jpg",
+          "sha256": "d9a9972dc8972d0086c2fb1eba54827a2bc0448217cf89d31ef1a9789f4c11f1",
+          "size": 125083
+        },
+        {
+          "path": "images/tongue/舌白色パッチ病的.jpg",
+          "sha256": "8d6372ac18ca11bba8b7c9446407c9847253a44ab76c17346f28e1bcb9306233",
+          "size": 92371
+        },
+        {
+          "path": "images/tongue/舌苔やや不良.jpg",
+          "sha256": "68a82da61841e8f2cfdde373f09b4137ade151277b9c7d36264c4f7209d16c2e",
+          "size": 287663
+        },
+        {
+          "path": "images/tongue/舌赤みが強い光沢やや不良.jpg",
+          "sha256": "04514632917629be61f3615412ff70bcbc777d6d090487646cab86a5be50f6b6",
+          "size": 407240
+        },
+        {
+          "path": "index.html",
+          "sha256": "b49182f0824b4855842977524dc2e8c817c54338a4b5e167af066603f19c09e3",
+          "size": 1134
+        },
+        {
+          "path": "manifest.webmanifest",
+          "sha256": "40bd82075834a8ad91ff04bef47c989a092b9530704aa2b95231c06616a98235",
+          "size": 498
+        },
+        {
+          "path": "registerSW.js",
+          "sha256": "8f9bb402f32051c8985a0fad99bdd3bd03076af755dcb98c38d20b632ca3430d",
+          "size": 753
+        },
+        {
+          "path": "sw.js",
+          "sha256": "54ec69281074122b9172945304571b51dd06af4146c660f5691b0b08bd5b1ee9",
+          "size": 2115
+        },
+        {
+          "path": "videos/meal-care/ng1.mp4",
+          "sha256": "9a621ec392b7be5a50847ce7f7f282e1b3cba7936a2258f8b33df9e350a0fc1c",
+          "size": 280572
+        },
+        {
+          "path": "videos/meal-care/ng2.mp4",
+          "sha256": "6d73cb3420589642b4a9b5d8961ecb921ef40b740cfc1d900e4385d773d93c65",
+          "size": 8255648
+        },
+        {
+          "path": "videos/meal-care/ng3.mp4",
+          "sha256": "6893f84359e3cc54e33a0bcea52affac8b4782bf2592b27b04473e67b9cf74dc",
+          "size": 3347723
+        },
+        {
+          "path": "videos/meal-care/ng4.mp4",
+          "sha256": "a50233843c1afc3c6e411f2384a1dc3550b4a9c80a55412108ee0c570ab34fa1",
+          "size": 1267535
+        },
+        {
+          "path": "workbox-8c29f6e4.js",
+          "sha256": "3ad21a9ff8347da9410d22a6a7e48bf664194241553f27949d187772d2af870f",
+          "size": 15123
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "name": "OralCare Navi - 口腔ケア教育アプリ",
+  "short_name": "OralCare Navi",
+  "description": "新人看護師向け口腔管理教育アプリ",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f0fdfa",
+  "theme_color": "#0f766e",
+  "lang": "ja",
+  "scope": "./",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ],
+  "id": "/special/oral-care/"
+}
