@@ -5,6 +5,7 @@ on:
       - backup/pre-migration-20261129
     paths:
       - '.github/workflows/capture-pre-migration.yml'
+      - 'capture-verified.py'
 permissions:
   contents: write
 jobs:
