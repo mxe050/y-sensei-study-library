@@ -58,10 +58,10 @@ jobs:
               os.environ['GIT_INDEX_FILE']=tmp+'/index'
               git('read-tree','--empty')
               entries={}
-              for f in packet['files']:
+              for index,f in enumerate(packet['files']):
                   path=f['path']; source=f['url']; size=f['size']; expected=f['sha256']; components=path.split('/')
                   if path in entries or any(part in ('','.','..') or part.lower()=='.git' for part in components) or chr(92) in path or any(ord(c)<32 for c in path): raise ValueError('Invalid backup path')
-                  valid=(path=='catalog.json' and source=='/api/backup/catalog?version='+version) or (path.startswith('articles/') and source.startswith('/api/articles/')) or (path.startswith('specials/') and source.startswith('/special/'))
+                  valid=(path=='catalog.json' or path.startswith(('articles/','specials/'))) and source=='/api/backup/file?version='+version+'&index='+str(index)
                   if not valid or not re.fullmatch('[0-9a-f]{64}',expected) or not 0<=size<=100*1024*1024:raise ValueError('Invalid file entry')
                   if path=='catalog.json' and expected!=version: raise ValueError('Catalog digest is invalid')
                   h=hashlib.sha256(); received=0
