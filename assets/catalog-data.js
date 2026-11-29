@@ -1,1 +1,0 @@
-window.STUDY_CATALOG = [];

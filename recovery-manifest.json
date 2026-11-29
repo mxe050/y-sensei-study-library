@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "site": "https://y-sensei-study-library.mxe05064.chatgpt.site",
+  "sitesCommit": "c948c156caf074d5bdbc78c7ecc5f7c87561e1c2",
+  "deployment": "appgdep_6b0b5a46b6ec8191bc36ffb3ec1749f3",
+  "articles": 8,
+  "objects": {
+    "articles/article-257f2b9bc5f50fda52011c76/_!DOCTYPE html__20261123_162745.html": {
+      "sha256": "d155c1eb796f95a0426aca6243f197e14b6616ba64a31f48cd9ede42f374017d",
+      "gitBlobSha1": "c755946d546ef0e1d13114be0682354bbb4b7a3e",
+      "bytes": 48226
+    },
+    "articles/article-307b3acd6b46d422921fc32d/cryotherapy_24h_meta_lab.html": {
+      "sha256": "bcac6c01810bf8439037fdd101eddd62c7b661098eefaa5b8db914e18e145230",
+      "gitBlobSha1": "3f1f81b7a1a8e22cad50cac1de41f33d19bcc498",
+      "bytes": 946315
+    },
+    "articles/article-a085da7d-6c83-424b-9643-f7e3cbae2d34/Blue_Radical_Evidence_Guide (2).html": {
+      "sha256": "7571c9a407a410ae9befb9dd6ad1a37582ea9477c630ff78c265367fe57a6301",
+      "gitBlobSha1": "5f3b415a2df32329cf6f9ca6cbc17c30ed01557f",
+      "bytes": 229443
+    },
+    "articles/article-bc079882-3d6b-40b0-99df-af79bece1f49/歯の着色_統合エビデンス学習アプリ_最終版.html": {
+      "sha256": "81177211d65adb2fd253c0ec9b5da46201269f5d1708e844e40ac98702d9caa1",
+      "gitBlobSha1": "53830c4129d6d4798b124133aeece711ae79ab1f",
+      "bytes": 1818550
+    },
+    "articles/article-d2d13a4a09c8bd04e3a73f2a/Periodontitis_T2DM_Observational_Review_Handbook_2026-11-23.html": {
+      "sha256": "aa6736f82f8755f878d4acd2d1fcdc8f60df112fcb5a38e714310b3201988ca9",
+      "gitBlobSha1": "0e9d7b63ddf35ca8b11a1ddd8cc791d2b0e941de",
+      "bytes": 6168301
+    },
+    "articles/article-db90e1c7-4300-4aa8-9876-9743bc53f3c3/Shao_2026_Figure2_CoreGRADE_ClinicalTopics.html": {
+      "sha256": "1d6f8a5c8181ee66ab56450d5350d008cb0a85e23b7af486252ea671f44d64ea",
+      "gitBlobSha1": "275355c337281311fff2b67b8c75bf38d4ade18d",
+      "bytes": 525768
+    },
+    "articles/article-e1b3acaeb0fe1393d546d2c2/Gormley2026_象牙質知覚過敏_統合解説.html": {
+      "sha256": "032eb006b6b5d9585c1abe56a3c9b19c31d6f67c03f0438c47fee306a3f278a5",
+      "gitBlobSha1": "805283f251c96c2e639c616e992aa1048a13e27f",
+      "bytes": 218416
+    },
+    "articles/article-e9a322a9-9846-4f71-8197-0749d57d9b34/Calabro2026_OFP_主要結果の読解・再解析案内版.html": {
+      "sha256": "8c60d6eb7cbab658893e6e83c168a588f88899f413ab2f9f8d37fd91e7f398a4",
+      "gitBlobSha1": "7455a212486adf5378ce573572b78ef12c431421",
+      "bytes": 689827
+    },
+    "catalog.json": {
+      "sha256": "eb5a75d8622641f3fb2612f9452e91c2367a155c05890ffbe47457e0dc8cb80b",
+      "gitBlobSha1": "88d660c5555983177a60f8d9c79f6e81ae3c54e3",
+      "bytes": 5084
+    },
+    "special/orofacial-pain/assets/index-BEinvO--.css": {
+      "sha256": "15fff5910e8ff93f3020f36f15b474913db6599927abe08eec48614333970913",
+      "gitBlobSha1": "876e63173e0f6ffd2bb75855380ab2edacddfb94",
+      "bytes": 50240
+    },
+    "special/orofacial-pain/assets/index-Bb4PBvg6.js": {
+      "sha256": "807c9c437d0a1f2438166e1c94a28187bccb52e4f12dbf0c5229959246683c9b",
+      "gitBlobSha1": "87136aa4c0db8368b39258159a6deb1ccb36e447",
+      "bytes": 864118
+    },
+    "special/orofacial-pain/bmj1-1.jpg": {
+      "sha256": "77b99905f2f3084b3403b02cc549fec73d9820cf7cd0070cb67c97a8b4ffdd1b",
+      "gitBlobSha1": "dc24f1f47fc46ed2e5b49e2e88cd8b8b2c3d2bbe",
+      "bytes": 82889
+    },
+    "special/orofacial-pain/bmj2-1.jpg": {
+      "sha256": "1aba79e5e99dea78733cb2ae552d4bdab3e2a62f13c681a326986ac0b98962b6",
+      "gitBlobSha1": "82fe8dd90ba74d255041ee57ded03a911197efe1",
+      "bytes": 221248
+    },
+    "special/orofacial-pain/bms-pamphlet.png": {
+      "sha256": "faddeae3dc31cb46e9f5bf06caac26198436edf99d708afa04c4de7acceea3aa",
+      "gitBlobSha1": "37d93c6931844964a880ed2e13a2d06e81c733c9",
+      "bytes": 7782136
+    },
+    "special/orofacial-pain/bms2-2.jpg": {
+      "sha256": "74f01f16cf3a906f9fb1c0f8cf7f6853dc18990c72abc1e82f60414bea69ef84",
+      "gitBlobSha1": "2b57c1c9f367dc3cac20f02e3e71279148b21001",
+      "bytes": 88937
+    },
+    "special/orofacial-pain/index.html": {
+      "sha256": "a99295eee49ab2ee50ed901ec5220454f330168aff29defae3655cc8275f4603",
+      "gitBlobSha1": "9c46879d0850459c911e12cf3a2a1a55cf4026c9",
+      "bytes": 538
+    }
+  }
+}
